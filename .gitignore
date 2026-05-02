@@ -1,0 +1,21 @@
+# raw datasets - too large for git, populate locally per README
+data/*
+!data/.gitkeep
+
+# streaming runtime artifacts (parquet shards, spark checkpoints)
+part-b-streaming/streaming_runtime/
+
+# jupyter
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# os
+.DS_Store
+Thumbs.db

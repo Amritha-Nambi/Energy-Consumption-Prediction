@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.OneHotEncoderModel","timestamp":1760752917779,"sparkVersion":"3.5.0","uid":"OneHotEncoder_5b3004b75c51","paramMap":{"outputCol":"cloud_coverage_ohe","inputCol":"cloud_coverage_index"},"defaultParamMap":{"handleInvalid":"error","dropLast":true,"outputCol":"OneHotEncoder_5b3004b75c51__output"}}

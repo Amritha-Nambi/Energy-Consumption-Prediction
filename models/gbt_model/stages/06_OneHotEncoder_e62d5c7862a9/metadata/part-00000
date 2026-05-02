@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.OneHotEncoderModel","timestamp":1760752917710,"sparkVersion":"3.5.0","uid":"OneHotEncoder_e62d5c7862a9","paramMap":{"inputCol":"day_of_week_index","outputCol":"day_of_week_ohe"},"defaultParamMap":{"outputCol":"OneHotEncoder_e62d5c7862a9__output","dropLast":true,"handleInvalid":"error"}}
